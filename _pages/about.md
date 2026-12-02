@@ -6,7 +6,7 @@ subtitle: "single-cell biophysics · instrumentation"
 
 hero:
   image: rbc-strip.jpg
-  alt: "Scanning electron micrographs of red blood cells, from an echinocyte and normal biconcave discs to sickled forms"
+  alt: "Scanning electron micrographs of red blood cells: two spiky echinocytes, two normal biconcave discs, and two sickled cells"
 
 profile:
   align: right
